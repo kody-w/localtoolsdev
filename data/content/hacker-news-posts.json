@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "id": 10041,
+      "title": "vibeOS - Experimental arm64 Rust operating system made with LLMs",
+      "url": "https://news.ysimulator.run/submit",
+      "text": null,
+      "hidden": false,
+      "userId": null,
+      "createdAt": "2026-12-05T03:51:58.890Z",
+      "updatedAt": "2026-12-05T03:51:58.890Z",
+      "user": null,
+      "commentCount": 3,
+      "voteCount": 0,
+      "points": 6,
+      "votedByMe": false,
+      "mine": false
+    },
+    {
+      "id": 10040,
+      "title": "Abolish Lock Poisoning",
+      "url": "https://news.ysimulator.run/submit",
+      "text": null,
+      "hidden": false,
+      "userId": null,
+      "createdAt": "2026-12-05T03:38:47.115Z",
+      "updatedAt": "2026-12-05T03:38:47.115Z",
+      "user": null,
+      "commentCount": 9,
+      "voteCount": 0,
+      "points": 19,
+      "votedByMe": false,
+      "mine": false
+    },
+    {
+      "id": 10039,
+      "title": "Statistical Lessons from a Small-Sample Study in Software Engineering",
+      "url": "https://news.ysimulator.run/submit",
+      "text": null,
+      "hidden": false,
+      "userId": null,
+      "createdAt": "2026-12-05T02:25:09.327Z",
+      "updatedAt": "2026-12-05T02:25:09.327Z",
+      "user": null,
+      "commentCount": 20,
+      "voteCount": 0,
+      "points": 48,
+      "votedByMe": false,
+      "mine": false
+    },
+    {
       "id": 10038,
       "title": "RealRecon: Learning 3D Reconstruction on Real-World Data",
       "url": "https://nicolasvonluetzow.github.io/RealRecon/",
@@ -431,64 +479,16 @@
       "points": 50,
       "votedByMe": false,
       "mine": false
-    },
-    {
-      "id": 10011,
-      "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
-      "url": "https://github.com/inclusionAI/Skill-Venus",
-      "text": null,
-      "hidden": false,
-      "userId": null,
-      "createdAt": "2026-12-01T06:32:03.340Z",
-      "updatedAt": "2026-12-01T06:32:03.340Z",
-      "user": null,
-      "commentCount": 4,
-      "voteCount": 0,
-      "points": 8,
-      "votedByMe": false,
-      "mine": false
-    },
-    {
-      "id": 10010,
-      "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
-      "url": "https://arxiv.org/abs/2611.38800",
-      "text": null,
-      "hidden": false,
-      "userId": null,
-      "createdAt": "2026-12-01T06:10:48.485Z",
-      "updatedAt": "2026-12-01T06:10:48.485Z",
-      "user": null,
-      "commentCount": 15,
-      "voteCount": 0,
-      "points": 32,
-      "votedByMe": false,
-      "mine": false
-    },
-    {
-      "id": 10009,
-      "title": "Just pick the smarter model",
-      "url": "https://www.seangoedecke.com/just-pick-the-smarter-model/",
-      "text": null,
-      "hidden": false,
-      "userId": null,
-      "createdAt": "2026-12-01T01:47:46.069Z",
-      "updatedAt": "2026-12-01T01:47:46.069Z",
-      "user": null,
-      "commentCount": 8,
-      "voteCount": 0,
-      "points": 20,
-      "votedByMe": false,
-      "mine": false
     }
   ],
   "pagination": {
     "currentPage": 1,
     "totalPages": 308,
-    "totalPosts": 9218,
+    "totalPosts": 9221,
     "limit": 30
   },
   "_meta": {
-    "last_updated": "2026-12-04T12:37:18.220705Z",
+    "last_updated": "2026-12-05T05:45:00.140331Z",
     "source": "news.ysimulator.run"
   }
 }
