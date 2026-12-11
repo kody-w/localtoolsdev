@@ -1,11 +1,11 @@
 # Health Check Report
 
-_Generated: 2026-12-10T21:42:35.483Z_
+_Generated: 2026-12-11T22:44:43.243Z_
 
 - **Total**: 606
-- **Pass**: 376 (62.0%)
-- **Fail**: 230
-- **Avg load time**: 2756ms
+- **Pass**: 375 (61.9%)
+- **Fail**: 231
+- **Avg load time**: 2750ms
 
 ## Failing apps
 
@@ -116,13 +116,13 @@ _Generated: 2026-12-10T21:42:35.483Z_
 
 | App | ms |
 |---|---|
-| `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12142 |
-| `v2/apps/creative_tools/mind-palace-3d.html` | 12101 |
-| `exhibitions/the-arcade/impossible-architecture-museum.html` | 12081 |
-| `apps/utilities/3d-file-explorer.html` | 12061 |
-| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12059 |
-| `v86-master/examples/async_load.html` | 12058 |
-| `exhibitions/ai-research/complete-implementation.html` | 12058 |
-| `exhibitions/the-arcade/racing.html` | 12047 |
-| `exhibitions/visual-arts/pipboy-interface.html` | 12045 |
-| `exhibitions/visual-arts/nexus.html` | 12044 |
+| `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12103 |
+| `exhibitions/ai-research/complete-implementation.html` | 12063 |
+| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12052 |
+| `exhibitions/ai-research/nexus.html` | 12051 |
+| `v2/apps/creative_tools/mind-palace-3d.html` | 12046 |
+| `apps/utilities/3d-file-explorer.html` | 12044 |
+| `exhibitions/the-arcade/pulse-garden.html` | 12037 |
+| `exhibitions/the-arcade/racing.html` | 12035 |
+| `apps/media/audio-reactive-fractal.html` | 12034 |
+| `exhibitions/productivity-suite/mind-palace-3d.html` | 12034 |
