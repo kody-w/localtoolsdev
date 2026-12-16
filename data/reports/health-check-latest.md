@@ -1,11 +1,11 @@
 # Health Check Report
 
-_Generated: 2026-12-16T01:50:08.491Z_
+_Generated: 2026-12-16T16:35:05.825Z_
 
 - **Total**: 606
 - **Pass**: 375 (61.9%)
 - **Fail**: 231
-- **Avg load time**: 2761ms
+- **Avg load time**: 2748ms
 
 ## Failing apps
 
@@ -73,7 +73,7 @@ _Generated: 2026-12-16T01:50:08.491Z_
 | [`exhibitions/simulation-lab/gameoflife.html`](https://kody-w.github.io/localFirstTools/exhibitions/simulation-lab/gameoflife.html) | `console.error` THREE.WebGLRenderer: Error creating WebGL context.<br>`pageerror` Uncaught Error: Error creating WebGL context. |
 | [`exhibitions/simulation-lab/linux-wasm-vm.html`](https://kody-w.github.io/localFirstTools/exhibitions/simulation-lab/linux-wasm-vm.html) | `http_404` linux-wasm-vm.html<br>`console.error` Failed to load resource: the server responded with a status of 404 (File not fou |
 | [`apps/media/audio-reactive-fractal.html`](https://kody-w.github.io/localFirstTools/apps/media/audio-reactive-fractal.html) | `load_timeout` 12000ms |
-| [`chrome-extension-build/index.html`](https://kody-w.github.io/localFirstTools/chrome-extension-build/index.html) | `console.error` Failed to load resource: the server responded with a status of 404 (File not fou<br>`http_404` chrome-extension-build/icon-192.png |
+| [`chrome-extension-build/index.html`](https://kody-w.github.io/localFirstTools/chrome-extension-build/index.html) | `http_404` chrome-extension-build/icon-192.png<br>`console.error` Failed to load resource: the server responded with a status of 404 (File not fou |
 | [`mars-habitat.html`](https://kody-w.github.io/localFirstTools/mars-habitat.html) | `console.error` THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not cr<br>`console.error` THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not cr |
 | [`medieval-workshop.html`](https://kody-w.github.io/localFirstTools/medieval-workshop.html) | `console.error` THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not cr<br>`console.error` THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not cr |
 | [`misty-canoe.html`](https://kody-w.github.io/localFirstTools/misty-canoe.html) | `console.error` THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not cr<br>`console.error` THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Could not cr |
@@ -116,13 +116,13 @@ _Generated: 2026-12-16T01:50:08.491Z_
 
 | App | ms |
 |---|---|
-| `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12125 |
-| `v86-master/examples/async_load.html` | 12066 |
-| `exhibitions/the-arcade/racing.html` | 12055 |
-| `exhibitions/ai-research/complete-implementation.html` | 12050 |
-| `exhibitions/the-arcade/impossible-architecture-museum.html` | 12048 |
-| `v2/apps/creative_tools/mind-palace-3d.html` | 12046 |
-| `exhibitions/ai-research/pipboy-interface.html` | 12040 |
+| `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12137 |
+| `exhibitions/visual-arts/pipboy-interface.html` | 12075 |
+| `v2/apps/creative_tools/mind-palace-3d.html` | 12070 |
+| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12059 |
+| `apps/utilities/3d-file-explorer.html` | 12056 |
+| `exhibitions/visual-arts/nexus.html` | 12052 |
+| `exhibitions/ai-research/nexus.html` | 12046 |
+| `exhibitions/ai-research/pipboy-interface.html` | 12039 |
 | `exhibitions/the-arcade/slow-light-aquarium.html` | 12039 |
-| `exhibitions/visual-arts/pipboy-interface.html` | 12039 |
-| `apps/media/audio-reactive-fractal.html` | 12038 |
+| `v86-master/examples/async_load.html` | 12035 |
