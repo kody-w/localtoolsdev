@@ -1,11 +1,11 @@
 # Health Check Report
 
-_Generated: 2026-12-16T16:35:05.825Z_
+_Generated: 2026-12-17T12:09:41.376Z_
 
 - **Total**: 606
-- **Pass**: 375 (61.9%)
-- **Fail**: 231
-- **Avg load time**: 2748ms
+- **Pass**: 376 (62.0%)
+- **Fail**: 230
+- **Avg load time**: 2759ms
 
 ## Failing apps
 
@@ -116,13 +116,13 @@ _Generated: 2026-12-16T16:35:05.825Z_
 
 | App | ms |
 |---|---|
-| `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12137 |
-| `exhibitions/visual-arts/pipboy-interface.html` | 12075 |
-| `v2/apps/creative_tools/mind-palace-3d.html` | 12070 |
-| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12059 |
-| `apps/utilities/3d-file-explorer.html` | 12056 |
-| `exhibitions/visual-arts/nexus.html` | 12052 |
-| `exhibitions/ai-research/nexus.html` | 12046 |
-| `exhibitions/ai-research/pipboy-interface.html` | 12039 |
-| `exhibitions/the-arcade/slow-light-aquarium.html` | 12039 |
-| `v86-master/examples/async_load.html` | 12035 |
+| `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12127 |
+| `exhibitions/ai-research/complete-implementation.html` | 12068 |
+| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12063 |
+| `exhibitions/simulation-lab/bioluminescent-ocean-trench.html` | 12062 |
+| `v86-master/examples/async_load.html` | 12056 |
+| `exhibitions/visual-arts/nexus.html` | 12041 |
+| `exhibitions/the-arcade/slow-light-aquarium.html` | 12040 |
+| `exhibitions/the-arcade/racing.html` | 12039 |
+| `v2/apps/creative_tools/mind-palace-3d.html` | 12037 |
+| `apps/media/audio-reactive-fractal.html` | 12036 |
