@@ -1,11 +1,11 @@
 # Health Check Report
 
-_Generated: 2026-12-19T11:19:34.616Z_
+_Generated: 2026-12-20T11:28:25.275Z_
 
 - **Total**: 606
-- **Pass**: 376 (62.0%)
-- **Fail**: 230
-- **Avg load time**: 2740ms
+- **Pass**: 373 (61.6%)
+- **Fail**: 233
+- **Avg load time**: 2756ms
 
 ## Failing apps
 
@@ -117,12 +117,12 @@ _Generated: 2026-12-19T11:19:34.616Z_
 | App | ms |
 |---|---|
 | `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12092 |
-| `exhibitions/the-arcade/impossible-architecture-museum.html` | 12053 |
-| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12037 |
-| `exhibitions/ai-research/pipboy-interface.html` | 12033 |
-| `exhibitions/ai-research/complete-implementation.html` | 12027 |
-| `apps/utilities/3d-file-explorer.html` | 12026 |
-| `exhibitions/the-arcade/slow-light-aquarium.html` | 12026 |
-| `exhibitions/visual-arts/nexus.html` | 12025 |
-| `apps/uncategorized/shader-playground.html` | 12024 |
-| `exhibitions/ai-research/nexus.html` | 12024 |
+| `exhibitions/ai-research/complete-implementation.html` | 12041 |
+| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12039 |
+| `exhibitions/the-arcade/impossible-architecture-museum.html` | 12034 |
+| `apps/utilities/3d-file-explorer.html` | 12033 |
+| `exhibitions/visual-arts/pipboy-interface.html` | 12032 |
+| `exhibitions/ai-research/nexus.html` | 12030 |
+| `v2/apps/creative_tools/mind-palace-3d.html` | 12030 |
+| `apps/media/audio-reactive-fractal.html` | 12029 |
+| `exhibitions/the-arcade/pulse-garden.html` | 12028 |
