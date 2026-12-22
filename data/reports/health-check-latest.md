@@ -1,11 +1,11 @@
 # Health Check Report
 
-_Generated: 2026-12-21T13:53:33.831Z_
+_Generated: 2026-12-22T13:16:08.348Z_
 
 - **Total**: 606
-- **Pass**: 376 (62.0%)
-- **Fail**: 230
-- **Avg load time**: 2761ms
+- **Pass**: 375 (61.9%)
+- **Fail**: 231
+- **Avg load time**: 2749ms
 
 ## Failing apps
 
@@ -116,13 +116,13 @@ _Generated: 2026-12-21T13:53:33.831Z_
 
 | App | ms |
 |---|---|
-| `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12121 |
-| `exhibitions/visual-arts/pipboy-interface.html` | 12077 |
-| `v2/apps/creative_tools/mind-palace-3d.html` | 12071 |
-| `exhibitions/the-arcade/racing.html` | 12063 |
-| `exhibitions/the-arcade/impossible-architecture-museum.html` | 12060 |
-| `apps/uncategorized/shader-playground.html` | 12058 |
-| `exhibitions/ai-research/complete-implementation.html` | 12058 |
-| `exhibitions/the-arcade/slow-light-aquarium.html` | 12048 |
-| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12045 |
-| `apps/utilities/3d-file-explorer.html` | 12040 |
+| `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12153 |
+| `v2/apps/creative_tools/mind-palace-3d.html` | 12126 |
+| `v86-master/examples/async_load.html` | 12072 |
+| `apps/ai-tools/neural-cellular-automata.html` | 12054 |
+| `exhibitions/visual-arts/nexus.html` | 12048 |
+| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12046 |
+| `apps/media/audio-reactive-fractal.html` | 12042 |
+| `apps/utilities/3d-file-explorer.html` | 12041 |
+| `exhibitions/the-arcade/pulse-garden.html` | 12041 |
+| `exhibitions/simulation-lab/bioluminescent-ocean-trench.html` | 12040 |
