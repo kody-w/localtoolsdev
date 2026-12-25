@@ -1,11 +1,11 @@
 # Health Check Report
 
-_Generated: 2026-12-24T13:02:57.623Z_
+_Generated: 2026-12-25T12:55:15.568Z_
 
 - **Total**: 606
 - **Pass**: 376 (62.0%)
 - **Fail**: 230
-- **Avg load time**: 2736ms
+- **Avg load time**: 2742ms
 
 ## Failing apps
 
@@ -116,13 +116,13 @@ _Generated: 2026-12-24T13:02:57.623Z_
 
 | App | ms |
 |---|---|
-| `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12127 |
-| `v2/apps/creative_tools/mind-palace-3d.html` | 12087 |
-| `exhibitions/the-arcade/impossible-architecture-museum.html` | 12060 |
-| `v86-master/examples/async_load.html` | 12056 |
-| `apps/utilities/3d-file-explorer.html` | 12048 |
-| `exhibitions/visual-arts/pipboy-interface.html` | 12045 |
-| `exhibitions/ai-research/complete-implementation.html` | 12040 |
-| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12034 |
-| `exhibitions/visual-arts/nexus.html` | 12034 |
-| `apps/media/audio-reactive-fractal.html` | 12032 |
+| `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12095 |
+| `apps/uncategorized/shader-playground.html` | 12056 |
+| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12047 |
+| `exhibitions/the-arcade/pulse-garden.html` | 12046 |
+| `apps/utilities/3d-file-explorer.html` | 12037 |
+| `exhibitions/ai-research/complete-implementation.html` | 12037 |
+| `v86-master/examples/async_load.html` | 12034 |
+| `v2/apps/creative_tools/mind-palace-3d.html` | 12034 |
+| `exhibitions/the-arcade/impossible-architecture-museum.html` | 12032 |
+| `exhibitions/the-arcade/slow-light-aquarium.html` | 12031 |
