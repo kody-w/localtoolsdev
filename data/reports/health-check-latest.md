@@ -1,11 +1,11 @@
 # Health Check Report
 
-_Generated: 2026-12-26T12:11:48.363Z_
+_Generated: 2026-12-27T12:26:15.871Z_
 
 - **Total**: 606
 - **Pass**: 375 (61.9%)
 - **Fail**: 231
-- **Avg load time**: 2751ms
+- **Avg load time**: 2757ms
 
 ## Failing apps
 
@@ -116,13 +116,13 @@ _Generated: 2026-12-26T12:11:48.363Z_
 
 | App | ms |
 |---|---|
+| `v86-master/examples/async_load.html` | 13113 |
 | `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12122 |
-| `v2/apps/creative_tools/mind-palace-3d.html` | 12072 |
-| `exhibitions/ai-research/complete-implementation.html` | 12053 |
-| `apps/utilities/3d-file-explorer.html` | 12050 |
-| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12046 |
-| `exhibitions/visual-arts/nexus.html` | 12046 |
-| `apps/media/audio-reactive-fractal.html` | 12041 |
-| `exhibitions/ai-research/pipboy-interface.html` | 12037 |
-| `exhibitions/visual-arts/pipboy-interface.html` | 12037 |
-| `exhibitions/simulation-lab/bioluminescent-ocean-trench.html` | 12035 |
+| `exhibitions/visual-arts/nexus.html` | 12079 |
+| `exhibitions/ai-research/complete-implementation.html` | 12077 |
+| `apps/utilities/3d-file-explorer.html` | 12076 |
+| `v2/apps/creative_tools/mind-palace-3d.html` | 12063 |
+| `exhibitions/productivity-suite/mind-palace-3d.html` | 12058 |
+| `exhibitions/visual-arts/pipboy-interface.html` | 12057 |
+| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12047 |
+| `exhibitions/the-arcade/slow-light-aquarium.html` | 12046 |
