@@ -1,11 +1,11 @@
 # Health Check Report
 
-_Generated: 2026-12-28T15:09:54.807Z_
+_Generated: 2026-12-29T14:18:30.783Z_
 
 - **Total**: 606
 - **Pass**: 375 (61.9%)
 - **Fail**: 231
-- **Avg load time**: 2759ms
+- **Avg load time**: 2780ms
 
 ## Failing apps
 
@@ -116,13 +116,13 @@ _Generated: 2026-12-28T15:09:54.807Z_
 
 | App | ms |
 |---|---|
-| `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12148 |
-| `exhibitions/visual-arts/pipboy-interface.html` | 12092 |
-| `exhibitions/the-arcade/impossible-architecture-museum.html` | 12071 |
-| `v2/apps/creative_tools/mind-palace-3d.html` | 12062 |
-| `apps/utilities/3d-file-explorer.html` | 12059 |
-| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12057 |
-| `exhibitions/ai-research/complete-implementation.html` | 12048 |
-| `exhibitions/visual-arts/nexus.html` | 12048 |
-| `exhibitions/the-arcade/pulse-garden.html` | 12041 |
-| `v86-master/examples/async_load.html` | 12039 |
+| `exhibitions/the-arcade/pokedex.html` | 12230 |
+| `exhibitions/visual-arts/3d-particle-physics-simulator.html` | 12130 |
+| `exhibitions/the-arcade/impossible-architecture-museum.html` | 12066 |
+| `apps/utilities/3d-file-explorer.html` | 12060 |
+| `exhibitions/ai-research/complete-implementation.html` | 12046 |
+| `apps/uncategorized/shader-playground.html` | 12041 |
+| `exhibitions/simulation-lab/nano-banana-chat-app.html` | 12040 |
+| `exhibitions/the-arcade/pulse-garden.html` | 12040 |
+| `exhibitions/visual-arts/nexus.html` | 12039 |
+| `exhibitions/simulation-lab/bioluminescent-ocean-trench.html` | 12037 |
